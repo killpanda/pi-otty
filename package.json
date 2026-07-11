@@ -1,0 +1,40 @@
+{
+  "name": "pi-otty",
+  "version": "0.1.0",
+  "description": "Otty terminal integration for pi coding agent — shows processing/idle status badges and notifications in the Otty terminal.",
+  "keywords": [
+    "pi-package",
+    "otty",
+    "terminal",
+    "notification",
+    "agent"
+  ],
+  "license": "MIT",
+  "author": "mayue <mayue05@qiyi.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/killpanda/pi-otty.git"
+  },
+  "homepage": "https://github.com/killpanda/pi-otty#readme",
+  "bugs": {
+    "url": "https://github.com/killpanda/pi-otty/issues"
+  },
+  "files": [
+    "extensions",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typescript": "^5.5.0"
+  }
+}
