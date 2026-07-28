@@ -1,5 +1,8 @@
 # pi-otty
 
+**⚠️NOTE: otty v1.3.1 officially supports pi coding agent. So you don't need this project any more.**
+
+
 Otty terminal notification integration for the [pi coding agent](https://pi.dev) — shows processing/idle status badges and fires notifications in the [Otty](https://otty.sh/) terminal.
 
 Inspired by [kimi-otty](https://github.com/youngxhui/kimi-otty), which brings the same Otty integration idea to the Kimi Code CLI. This project ports that approach to the pi extension platform.
